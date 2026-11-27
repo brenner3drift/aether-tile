@@ -1,2 +1,5 @@
 # aether-tile
-Lightweight Dart utilities and helpers (aether-tile)
+
+Lightweight `Dart` utilities maintained by @brenner3drift.
+
+- Focus: Enjoying the quiet craft of well-structured software.
